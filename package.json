@@ -1,0 +1,16 @@
+{
+  "name": "eco-bot",
+  "version": "1.0.0",
+  "description": "Lightweight local chatbot 'Eco' that uses cv.pdf and the website to answer questions.",
+  "main": "eco-bot.js",
+  "scripts": {
+    "start": "node eco-bot.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pdf-parse": "^1.1.1",
+    "cors": "^2.8.5"
+  }
+}
